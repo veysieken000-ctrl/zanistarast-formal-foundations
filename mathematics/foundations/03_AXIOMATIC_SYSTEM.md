@@ -1,26 +1,9 @@
+# Tarihsel kamu sürümü
 
-# Zanistarast Axiomatic System
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-1. Purpose
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/mathematics/foundations/03_AXIOMATIC_SYSTEM.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-2. Primitive Symbols
-
-3. Primitive Relations
-
-4. Primitive Operations
-
-5. Axiom Dependency Graph
-
-6. Consistency Requirements
-
-7. Completeness Goals
-
-8. Independence Requirements
-
-9. Extension Rules
-
-10. Version History
-
-
-
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

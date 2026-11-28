@@ -1,18 +1,9 @@
-Yek Principle
+# Tarihsel kamu sürümü
 
-Yek denotes the unique distinguishable identity of every created entity.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Every admissible entity possesses at least one invariant property that
-distinguishes it from every other admissible entity.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/axioms/YEK_PRINCIPLE.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-This uniqueness is preserved throughout the canonical Zanistarast
-pipeline.
-
-Yek is a mathematical principle describing created uniqueness.
-
-It is not identical with Ehad.
-
-Ehad is exclusively the Divine attribute and is outside the mathematical
-formalization.
-
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

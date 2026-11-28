@@ -1,0 +1,830 @@
+{
+  "schema": "zanistarast.archive-index.v1",
+  "repository": "veysieken000-ctrl/zanistarast-formal-foundations",
+  "source_commit": "1bfb206dc8f0ad5e57bb5a75f8cae8eca90ca5fa",
+  "created_on": "2026-11-28",
+  "classification": "PREVIOUS_PUBLIC_EDITION",
+  "classification_does_not_assert_falsity": true,
+  "source_files": [
+    {
+      "path": "CORE.md",
+      "git_blob": "9c6031f60617c9624ebdbf48aceb90054c7056ce",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "58a35229a1a236d2e9e470b42644572e41273766",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/Constraints.agda",
+      "git_blob": "a8ff6c8c8d07e12883cbd4790ab795f51706d83f",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/Core.agda",
+      "git_blob": "977cc6086887f35bc2c959d23e5a49d37f8329d4",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/Invariants.agda",
+      "git_blob": "73b144cb143f93ed8051ff60bf8a813843cd542e",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/Main.agda",
+      "git_blob": "de8ba251e78d0e482809a00477b551941e6c1c2f",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/Objectives.agda",
+      "git_blob": "0ab74d9e3fe3e4799b6a008a2c769650c0628b45",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/Operators.agda",
+      "git_blob": "e09a74ec9a63517e009340d1cde5f8d4b68e498c",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/Primitive.agda",
+      "git_blob": "50337d186e8696834f2f5445564e83258accca5d",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/Proofs.agda",
+      "git_blob": "0c5b9c0fec7de51bb5bb4bbc2385ee2ca8bff083",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/StateSpace.agda",
+      "git_blob": "34b782ae2b133e365b3f70c8a565aea306402496",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/Theorems.agda",
+      "git_blob": "af33e577172f7c5fff58980fdd984b65b2ab75d2",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/UnifiedSystem.agda",
+      "git_blob": "d8029ad3e1bd9e97f4b629a412bea1dbc44eb1c1",
+      "mode": "100644"
+    },
+    {
+      "path": "agda/Yek.agda",
+      "git_blob": "99affd3e36b2f0b17c39f750cb54715ee6255085",
+      "mode": "100644"
+    },
+    {
+      "path": "algorithms/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "architecture/DEPENDENCY_GRAPH.md",
+      "git_blob": "ead46a1f3981212077e469a2c35f2302f77b88f3",
+      "mode": "100644"
+    },
+    {
+      "path": "artificial_intelligence/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "axioms/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "axioms/01_HEBUN_AXIOMS.md",
+      "git_blob": "6f317e741a0844fa700a0e9c76836656c900a6b9",
+      "mode": "100644"
+    },
+    {
+      "path": "axioms/02_ZANABUN_AXIOMS.md",
+      "git_blob": "b78caa58a1e0dc28aba4b20bdcfaac99cb7fe7c7",
+      "mode": "100644"
+    },
+    {
+      "path": "axioms/03_MABUN_AXIOMS.md",
+      "git_blob": "95ccadfd39415307b21860511bec8ce27a849393",
+      "mode": "100644"
+    },
+    {
+      "path": "axioms/04_RABUN_AXIOMS.md",
+      "git_blob": "b53bc41bf0c64253aeb4099af35b5a5e948b5341",
+      "mode": "100644"
+    },
+    {
+      "path": "axioms/GLOBAL_INVARIANTS.md",
+      "git_blob": "5cb9b38e40ca726b381f2db1527fb685847e1fd4",
+      "mode": "100644"
+    },
+    {
+      "path": "axioms/GLOBAL_ZANISTARAST_AXIOMS.md",
+      "git_blob": "4fd2c8ba2c5c7fd8be1d8bd18a7e2a38f27f8db1",
+      "mode": "100644"
+    },
+    {
+      "path": "axioms/UNIFIED_EQUATION.md",
+      "git_blob": "855e4c3e4b33fa92bd06d3197bd989f4f8a56b46",
+      "mode": "100644"
+    },
+    {
+      "path": "axioms/YEK_PRINCIPLE.md",
+      "git_blob": "2a294eb2836d05a760ffbccfaec5159a56b074a9",
+      "mode": "100644"
+    },
+    {
+      "path": "benchmarks/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "category_theory/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/Constraints.v",
+      "git_blob": "d338fbbf947dec6d52a527f0ee67d9b67f9cdcf1",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/Core.v",
+      "git_blob": "e61bb7e66d116a81c70be47fbac2ac94e2b95bc1",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/Invariants.v",
+      "git_blob": "4d6943f7b584c067dc641c3b19bd57c3a33331e6",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/Main.v",
+      "git_blob": "89c24f89ae3e655ca634f630e11732288547209e",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/Objectives.v",
+      "git_blob": "dfd3db5dad8275856e1d45650fd4d7c95c9386df",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/Operators.v",
+      "git_blob": "4aef0c6d162c93fde41850e864c0b1700e390697",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/Primitive.v",
+      "git_blob": "128093e4a88f92216822307d0503637f7a17172d",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/Proofs.v",
+      "git_blob": "0ffba90e6d00960d3b0446f5de88f550d7db3cae",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/StateSpace.v",
+      "git_blob": "44a6e9fbd41a5b042ed2cc0fe36993c20fae9abd",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/Theorems.v",
+      "git_blob": "2df94f93add2152201ac1eeae51005c31058f898",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/UnifiedSystem.v",
+      "git_blob": "62e6ac4436f8142c2e1760ed6266a099ebbfde44",
+      "mode": "100644"
+    },
+    {
+      "path": "coq/Yek.v",
+      "git_blob": "d800e2598070d83e1e41b9f548a292a3b51433c6",
+      "mode": "100644"
+    },
+    {
+      "path": "datasets/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "definitions/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/KURUCU_KANONIK_EHAD_TEK_YEK_2026-10-16.md",
+      "git_blob": "312510036f6c6516468296019b9dff2e489e74a8",
+      "mode": "100644"
+    },
+    {
+      "path": "experiments/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "formal_verification/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "invariants/operators/HEBUN_INVARIANTS.md",
+      "git_blob": "4523222deb2267a5e84dce150f25b43fc2f40f8f",
+      "mode": "100644"
+    },
+    {
+      "path": "invariants/operators/MABUN_INVARIANTS.md",
+      "git_blob": "89c1aa72aa86bed478586854a9e87b28a3a651b4",
+      "mode": "100644"
+    },
+    {
+      "path": "invariants/operators/RABUN_INVARIANTS.md",
+      "git_blob": "f66cfe8e1fe43d6ebf503f11e8d739ea1a42e6a9",
+      "mode": "100644"
+    },
+    {
+      "path": "invariants/operators/RASTERAST_INVARIANTS.md",
+      "git_blob": "43816ea93c6bf78b506e3703552183494a4b0df2",
+      "mode": "100644"
+    },
+    {
+      "path": "invariants/operators/ZANABUN_INVARIANTS.md",
+      "git_blob": "04ff76a2ff240e01b351c8759c45f478fc110809",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/Constraints.thy",
+      "git_blob": "dab5e46e85e43240e98bb867524a3a735a8bc2e3",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/Core.thy",
+      "git_blob": "59f59cc4474ed5712b41f376bbceb01afa99ebc5",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/Invariants.thy",
+      "git_blob": "32b46bb65c727e66ef132d115596d8484b747c4a",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/Main.thy",
+      "git_blob": "46477665f7de133d3ae440f5aa245045a880036a",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/Objectives.thy",
+      "git_blob": "0a0ad585e0c782c23c0688a94601734e85d369fe",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/Operators.thy",
+      "git_blob": "f684a72e7a155395cca71abdb23b4d035a778120",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/Primitive.thy",
+      "git_blob": "60d37d9baaada06892a19c09e330b3ca6dcdbbc0",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/Proofs.thy",
+      "git_blob": "a06562015d1ed100f1a44a977fdb4da44aa0cc00",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/StateSpace.thy",
+      "git_blob": "bcfdb0f8a052af10a577b375c724e0843a39b156",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/Theorems.thy",
+      "git_blob": "fd0640d545c0e0238ffb03afbd6cc36aebc0b974",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/UnifiedSystem.thy",
+      "git_blob": "26ddf471df3f4e018b466b7f667de6185f4aa117",
+      "mode": "100644"
+    },
+    {
+      "path": "isabelle/Yek.thy",
+      "git_blob": "6971ece1bc93c9d9dfbe75ff8b6f84dccdf9b945",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/Constraints.lean",
+      "git_blob": "56cb090d8b2e999134c61cc34e053b8507c34245",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/Core.lean",
+      "git_blob": "018158438982e6e9ef3be496acd312a1cff916f0",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/Invariants.lean",
+      "git_blob": "ffb036ccecf8d2794628b2641edc2f82e4fd2375",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/Main.lean",
+      "git_blob": "a7a8535ddc75e22a4d2cf8a4bed723b38c7b9722",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/Objectives.lean",
+      "git_blob": "9b7ec67c4bdb143d35c2f479a27f41985fd8a444",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/Operators.lean",
+      "git_blob": "15e9d456e2e7cd68a7808690d844fbdbc2e8f2bf",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/Primitive.lean",
+      "git_blob": "336fdbc7fac04c5a70eb1ddd0cac359d6cfab268",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/Proofs.lean",
+      "git_blob": "3a80d1d794695da4557a3eb0ee40a66c07a058a8",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/StateSpace.lean",
+      "git_blob": "dd47ccfaccfe53630acb1f43637cda427b97b8c1",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/Theorems.lean",
+      "git_blob": "d28f3c6a2e8598290ea44758905ba8254f7d17e7",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/UnifiedSystem.lean",
+      "git_blob": "774f89bac87204d675c10e242bbe18962e9f20e3",
+      "mode": "100644"
+    },
+    {
+      "path": "lean/Yek.lean",
+      "git_blob": "e1ef5b4812ce3b5d0b82b6971c92bc23c2d3497c",
+      "mode": "100644"
+    },
+    {
+      "path": "lemmas/operators/HEBUN_LEMMAS.md",
+      "git_blob": "dc4f5c02528be47537e8371a6349f4d0cf72ec6f",
+      "mode": "100644"
+    },
+    {
+      "path": "lemmas/operators/MABUN_LEMMAS.md",
+      "git_blob": "ae5022159cf10d18f226f55952969fd8110d45d8",
+      "mode": "100644"
+    },
+    {
+      "path": "lemmas/operators/RABUN_LEMMAS.md",
+      "git_blob": "b802dc613cf4a9b84da406fca5c721d3cc9aee09",
+      "mode": "100644"
+    },
+    {
+      "path": "lemmas/operators/RASTERAST_LEMMAS.md",
+      "git_blob": "0c00cbdcb8cce814e38d4a0a2b9d22e1d1a56698",
+      "mode": "100644"
+    },
+    {
+      "path": "lemmas/operators/ZANABUN_LEMMAS.md",
+      "git_blob": "812d5a30e8b8ac19abd26da5357e45fe223605da",
+      "mode": "100644"
+    },
+    {
+      "path": "matematik/operatör_cebiri/OPERATÖR_METRİKLERİ.md",
+      "git_blob": "403714893d7d804784848433ac519a3eea28caa0",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/00_NOTATION.md",
+      "git_blob": "9454ef6306949309259331721dfd79b8b0ac8102",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/01_DEFINITIONS.md",
+      "git_blob": "7704be7daf0703c3d9716b573c2d22e62a4eb2a8",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/02_SYMBOL_GLOSSARY.md",
+      "git_blob": "0b9c6670ad73884e8d4a117c39d383c447510460",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/constraints/CONSTRAINT_SYSTEM.md",
+      "git_blob": "59931742a6249e0dd1bbc932125789d3bc3eda08",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/constraints/FEASIBLE_SETS.md",
+      "git_blob": "81fe608ab412656dcd92ad738787036ab3b683a6",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/foundations/00_PRIMITIVES.md",
+      "git_blob": "e01b43851f9f0cbf98682b2414907df00cade391",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/foundations/03_AXIOMATIC_SYSTEM.md",
+      "git_blob": "36f3f9ec316c2e94535f5d0bbc826ee66dedabc1",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/foundations/04_META_AXIOMS.md",
+      "git_blob": "7a5488a96ac45b279d87f4e25e0e90fa1d0647ca",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/foundations/05_PROOF_SYSTEM.md",
+      "git_blob": "3920576cc7ed22ad377418c0412857b0ef850d54",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/objective_functions/OBJECTIVE_FUNCTIONS.md",
+      "git_blob": "010256605173fb2f852726f522da6c3d6d962ce1",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operator_algebra/ASSOCIATIVITY.md",
+      "git_blob": "58125bd607d21d9866b261fb017866918f551387",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operator_algebra/COMPOSITION.md",
+      "git_blob": "69fca42bc6fcbf2bd602dfe0440190fdeb12e309",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operator_algebra/IDENTITY_OPERATOR.md",
+      "git_blob": "4bd6568b7bd4a85a6c8b2be79e7ea23209b62569",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operator_algebra/OPERATOR_SET.md",
+      "git_blob": "26463b2065bfdd0332ca441fcc1cf2bf4dbeb253",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operator_algebra/OPERATOR_TOPOLOGY.md",
+      "git_blob": "614151d8e2aa41bcc983f028c5b44f7343892668",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operator_algebra/PARTIAL_COMPOSITION.md",
+      "git_blob": "26d2326ac7a3500223e23a8be535ae1f498c9711",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operators/00_OPERATOR_FAMILY.md",
+      "git_blob": "fc31e891a6f8c5b5aa191f631978780703e860ad",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operators/00_OPERATOR_INTERFACE.md",
+      "git_blob": "da3f80dce9b0b8731d0ea4998456d940b0822804",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operators/00_OPERATOR_SPACE.md",
+      "git_blob": "4e68887d653ba9aaa75d20994e676a48d58cba16",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operators/00_OPERATOR_SPECIFICATION.md",
+      "git_blob": "4127869c3aadc07930aa8b863dce3d2e0815c3fe",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operators/01_HEBUN_OPERATOR.md",
+      "git_blob": "c451b8a9aa73ee9fa16746757914f078579af433",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operators/02_ZANABUN_OPERATOR.md",
+      "git_blob": "5161b127e3878534abee97e02c54933b3f6ba515",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operators/03_MABUN_OPERATOR.md",
+      "git_blob": "f5e2589373671bf357fa06cb020c96da7ed2e315",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operators/04_RABUN_OPERATOR.md",
+      "git_blob": "85ebabaf0c55224b4afa104f64c8272cc22e7829",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operators/05_RASTERAST_OPERATOR.md",
+      "git_blob": "180d04d56c79b60887c2f5ea7df758230e293a72",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operators/HEBUN_OPERATOR_PROPERTIES.md",
+      "git_blob": "256e12465ed42e077beef22961dc615da5c6e3f7",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/operators/OPERATOR_ALGEBRA.md",
+      "git_blob": "f206e6bbf7f62294abb16e07d53840715c4dbbae",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/optimization/MULTI_OBJECTIVE_OPTIMIZATION.md",
+      "git_blob": "eca8fceb032746213950310735253e226121d3e0",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/optimization/OPTIMALITY_CONDITIONS.md",
+      "git_blob": "afded055d7081076a4757e4bf75b3019a01f3082",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/state_spaces/GLOBAL_STATE_SPACE.md",
+      "git_blob": "6c33aff97d8517999e2373658e5f9d834a6eac69",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/state_spaces/INFORMATION_GEOMETRY.md",
+      "git_blob": "1806852255079a4bc22b8812dd61a95a0e415a2e",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/state_spaces/STATE_DYNAMICS.md",
+      "git_blob": "f7a481bddfd6a07b0d6e130ae1418cffbb8717f5",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/state_spaces/STATE_GEOMETRY.md",
+      "git_blob": "e51c7fcaa37d3739b39b3a9c159829690de7e403",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/state_spaces/STATE_MANIFOLDS.md",
+      "git_blob": "7dfd42de248ebb0b412817ac88d8bfb782750325",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/state_spaces/STATE_METRICS.md",
+      "git_blob": "be9f4c33554bfe2e0356d0af99946695cbfc4398",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/state_spaces/STATE_TRANSITIONS.md",
+      "git_blob": "b20af19369f8c841ab054e7686cfd7cb2c1d7166",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/structures/AI_FOUNDATIONS.md",
+      "git_blob": "874cb9f2286ca51c36a1c257e19d975ddea20af1",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/structures/ALGEBRA.md",
+      "git_blob": "71bcdb6834fe69f0facb93d453ff5bf3ed7b0652",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/structures/CATEGORY_THEORY.md",
+      "git_blob": "fe0890b4b333ee276fe53be4912447cc71c0bdf9",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/structures/INFORMATION_THEORY.md",
+      "git_blob": "490c3c968433322eba8698ad10b124613e165e32",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/structures/LOGIC.md",
+      "git_blob": "b151c7428d47d29abe27ae0e5d8cae31ef47843c",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/structures/NETWORK_THEORY.md",
+      "git_blob": "d263c192be1c30112f8b324c44842389d0912314",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/structures/SET_THEORY.md",
+      "git_blob": "8443f57d36417bf6f1000b9b6089740cd25feb7f",
+      "mode": "100644"
+    },
+    {
+      "path": "mathematics/structures/SYSTEMS_THEORY.md",
+      "git_blob": "743e6f668d327b41f6938109173bf2069efb2b0c",
+      "mode": "100644"
+    },
+    {
+      "path": "network/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "proofs/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "proofs/UNIFIED_SYSTEM_PROOFS.md",
+      "git_blob": "2611f9d82f2c3ad413284636dff67a5b5e6058c6",
+      "mode": "100644"
+    },
+    {
+      "path": "proofs/operators/HEBUN_PROOFS.md",
+      "git_blob": "d3833c8430cc53a7e36ad4fbfe6b031661db3132",
+      "mode": "100644"
+    },
+    {
+      "path": "proofs/operators/MABUN_PROOFS.md",
+      "git_blob": "2a029a0916c8c3097e027743548b7c3aaa57e04f",
+      "mode": "100644"
+    },
+    {
+      "path": "proofs/operators/RABUN_PROOFS.md",
+      "git_blob": "89b2ee8d247247d9229334badf0033324b093d24",
+      "mode": "100644"
+    },
+    {
+      "path": "proofs/operators/RASTERAST_PROOFS.md",
+      "git_blob": "0abaa2df33f3dd8991b3ae8be7d92de29c35ec46",
+      "mode": "100644"
+    },
+    {
+      "path": "proofs/operators/ZANABUN_PROOFS.md",
+      "git_blob": "75612e9c8e0f5b5c372857b0f87980e535c07225",
+      "mode": "100644"
+    },
+    {
+      "path": "propositions/operators/HEBUN_PROPOSITIONS.md",
+      "git_blob": "28afb7633a2fa18cb9b775507f41e755bfe47f6c",
+      "mode": "100644"
+    },
+    {
+      "path": "propositions/operators/MABUN_PROPOSITIONS.md",
+      "git_blob": "6ec081ad6e59355a0c58acc2dc41c153e822f59a",
+      "mode": "100644"
+    },
+    {
+      "path": "propositions/operators/RABUN_PROPOSITIONS.md",
+      "git_blob": "8b5deaebae7a7030b395a9a8c73a0c9685f70a7b",
+      "mode": "100644"
+    },
+    {
+      "path": "propositions/operators/RASTERAST_PROPOSITIONS.md",
+      "git_blob": "44e8746cba6cece923b408c206da961dc4279303",
+      "mode": "100644"
+    },
+    {
+      "path": "propositions/operators/ZANABUN_PROPOSITIONS.md",
+      "git_blob": "03a644e755ed4ced2f09b8e17cf05785f24c3fc2",
+      "mode": "100644"
+    },
+    {
+      "path": "simulations/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "spec/constraints.yaml",
+      "git_blob": "30312053baed1536f704f72d16c3de437e5fc55d",
+      "mode": "100644"
+    },
+    {
+      "path": "spec/core.yaml",
+      "git_blob": "c8239ccb69a66995ab9b22de6354a2ffc5cf076c",
+      "mode": "100644"
+    },
+    {
+      "path": "spec/invariants.yaml",
+      "git_blob": "17b0bffefb0ec7b4c1706dc163251b6c5f18d04f",
+      "mode": "100644"
+    },
+    {
+      "path": "spec/objectives.yaml",
+      "git_blob": "47dc2c039c4fabe873bfad3ea12844d67f12b9d6",
+      "mode": "100644"
+    },
+    {
+      "path": "spec/operators.yaml",
+      "git_blob": "9612a9a627098c31342ab73d836f815859fd51bf",
+      "mode": "100644"
+    },
+    {
+      "path": "spec/primitives.yaml",
+      "git_blob": "a4d0d627b5f1b317b420f67de147bb170171a9bb",
+      "mode": "100644"
+    },
+    {
+      "path": "spec/proofs.yaml",
+      "git_blob": "db17401c209c3d617b0a14dfeb6442d74e42c914",
+      "mode": "100644"
+    },
+    {
+      "path": "spec/theorems.yaml",
+      "git_blob": "7d495e631bc436a5d423249fb15b76d9c5e9d905",
+      "mode": "100644"
+    },
+    {
+      "path": "spec/unified_system.yaml",
+      "git_blob": "ed51fb3b287855a6f2c5b7c72a009a64b8b75dd2",
+      "mode": "100644"
+    },
+    {
+      "path": "spec/version.yaml",
+      "git_blob": "a6e801e1490b70a5c992f71065583e809c0c8498",
+      "mode": "100644"
+    },
+    {
+      "path": "spec/yek.yaml",
+      "git_blob": "cedfe223a48c6baa3b16193a0760d0cc4d6cae9f",
+      "mode": "100644"
+    },
+    {
+      "path": "standards/00_WRITING_STANDARD.md",
+      "git_blob": "26c91b893c42588126fa5bc328bccf3eeaea1539",
+      "mode": "100644"
+    },
+    {
+      "path": "systems/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "theorems/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "theorems/UNIFIED_SYSTEM_THEOREMS.md",
+      "git_blob": "8d186979b32127beb4a4ea745509b3648df1d684",
+      "mode": "100644"
+    },
+    {
+      "path": "theorems/operators/HEBUN_THEOREMS.md",
+      "git_blob": "627b0b10e51fef3bccd7e966cc7f59a5367b9146",
+      "mode": "100644"
+    },
+    {
+      "path": "theorems/operators/MABUN_THEOREMS.md",
+      "git_blob": "fe5124f23df4e8275b7e82019c95f196f11f4f6a",
+      "mode": "100644"
+    },
+    {
+      "path": "theorems/operators/RABUN_THEOREMS.md",
+      "git_blob": "c657d19f1005dc768b640a4a0775f436806880e8",
+      "mode": "100644"
+    },
+    {
+      "path": "theorems/operators/RASTERAST_THEOREMS.md",
+      "git_blob": "a1c0607ddbda1f3815c67d5853f30c9a15816617",
+      "mode": "100644"
+    },
+    {
+      "path": "theorems/operators/ZANABUN_THEOREMS.md",
+      "git_blob": "32a09667ded3c15b5619aa9afe0fd7f26ebd633d",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "verification_manifest.yaml",
+      "git_blob": "12245c35039c174376072e2199cd58b199d98e8c",
+      "mode": "100644"
+    }
+  ]
+}

@@ -1,90 +1,9 @@
-# Identity Operator
+# Tarihsel kamu sürümü
 
-Version 1.0
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
----
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/mathematics/operator_algebra/IDENTITY_OPERATOR.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-# Purpose
-
-This document defines the identity operator of the Zanistarast Operator
-Algebra.
-
----
-
-# Definition
-
-Let
-
-Id : Ω → Ω
-
-be the identity operator.
-
-For every admissible state
-
-Ψ
-
-Id(Ψ)=Ψ
-
----
-
-# Properties
-
-Identity preserves every admissible state.
-
-Identity introduces no modification.
-
-Identity preserves all invariants.
-
-Identity preserves verification status.
-
----
-
-# Left Identity
-
-For every admissible operator
-
-F
-
-Id ∘ F = F
-
----
-
-# Right Identity
-
-For every admissible operator
-
-F
-
-F ∘ Id = F
-
----
-
-# Canonical Identity
-
-The identity operator acts on every state space
-
-Ω
-
-ΩH
-
-ΩZ
-
-ΩM
-
-ΩR
-
-ΩV
-
----
-
-# Future Work
-
-Associativity
-
-Operator Inverses
-
-Operator Categories
-
-Operator Monoids
-
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.
